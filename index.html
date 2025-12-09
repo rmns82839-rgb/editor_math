@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Editor WYSIWYG con MathQuill</title> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mathquill@0.10.1/build/mathquill.css"/> <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/mathquill@0.10.1/build/mathquill.min.js"></script> <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div class="container">
+        <h1>✨ Editor de Ecuaciones Interactivo</h1>
+        
+        <p>¡Haz clic en el área azul para empezar a escribir! Utiliza <code>/</code> para fracciones, <code>^</code> para exponentes y <code>sqrt</code> para raíces.</p>
+        
+        <div id="editable-math"></div>
+        
+        <h2>Salida (Código LaTeX generado):</h2>
+        
+        <div id="latex-output" class="latex-box">
+            Escribe para generar el código LaTeX...
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
